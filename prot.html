@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Varshith H D</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        header {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #667eea;
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        /* Main Content Sections */
+        section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            color: #555;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            color: #555;
+        }
+
+        /* Skills Section */
+        .skills-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skills-list li {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .skills-list li:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Projects Section */
+        .project {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+        }
+
+        .project h4 {
+            color: #667eea;
+        }
+
+        /* Education/Experience Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1em;
+        }
+
+        table td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table tr:hover {
+            background: #f8f9fa;
+        }
+
+        /* Contact Section */
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .skills-list {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+
+        /* Utility Classes */
+        .highlight {
+            color: #667eea;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Profile -->
+        <header>
+            <img src="/varshith.jpg" alt="Profile Picture" class="profile-img">
+            <h1>Varshith H D</h1>
+            <p class="tagline">Web Developer | Designer | Problem Solver</p>
+        </header>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm <span class="highlight">Varshith H D</span>, a passionate web developer with a love for creating beautiful and functional websites. With over 3 years of experience in front-end and back-end development, I specialize in building responsive, user-friendly applications that solve real-world problems.
+            </p>
+            <p>
+                I believe in writing clean, maintainable code and staying up-to-date with the latest web technologies. When I'm not coding, you can find me exploring new design trends, contributing to open-source projects, or enjoying a good cup of coffee while brainstorming my next project.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <h3>Technical Skills</h3>
+            <ul class="skills-list">
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>React.js & Vue.js</li>
+                <li>Node.js & Express</li>
+                <li>Python & Django</li>
+                <li>MySQL & MongoDB</li>
+                <li>Git & GitHub</li>
+                <li>Responsive Web Design</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+            
+            <div class="project">
+                <h4>E-Commerce Platform</h4>
+                <p>
+                    Developed a full-stack e-commerce website using React and Node.js with payment gateway integration. The platform features user authentication, product management, shopping cart functionality, and order tracking.
+                </p>
+                <p><strong>Technologies:</strong> React, Node.js, Express, MongoDB, Stripe API</p>
+            </div>
+
+            <div class="project">
+                <h4>Weather Dashboard</h4>
+                <p>
+                    Created an interactive weather dashboard that displays real-time weather information for multiple cities. The application uses external APIs to fetch weather data and presents it in an intuitive, visually appealing interface.
+                </p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript, OpenWeather API</p>
+            </div>
+
+            <div class="project">
+                <h4>Portfolio Website Generator</h4>
+                <p>
+                    Built a web application that allows users to create their own portfolio websites by filling out a simple form. The tool generates a fully responsive, customizable portfolio with various themes and layouts.
+                </p>
+                <p><strong>Technologies:</strong> Vue.js, Python, Flask, Bootstrap</p>
+            </div>
+        </section>
+
+        <!-- Education/Experience Section -->
+        <section id="education">
+            <h2>Education & Experience</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Institution/Company</th>
+                        <th>Degree/Position</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023 - Present</td>
+                        <td>Tech Solutions Inc.</td>
+                        <td>Senior Web Developer</td>
+                    </tr>
+                    <tr>
+                        <td>2020 - 2023</td>
+                        <td>Digital Innovations Ltd.</td>
+                        <td>Front-End Developer</td>
+                    </tr>
+                    <tr>
+                        <td>2016 - 2020</td>
+                        <td>State University</td>
+                        <td>B.Sc. Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>2018 - 2020</td>
+                        <td>Freelance</td>
+                        <td>Web Developer & Designer</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p style="text-align: center; margin-bottom: 30px;">
+                I'm always interested in hearing about new projects and opportunities. Feel free to reach out!
+            </p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/V" target="_blank">LinkedIn</a>
+                <a href="https://github.com/johndoe" target="_blank">GitHub</a>
+                <a href="mailto:john.doe@example.com">Email Me</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Varshith H D. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
